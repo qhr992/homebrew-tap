@@ -1,6 +1,6 @@
 cask "omnihub" do
-  version "1.11.0"
-  sha256 "906348daaba5fd02f34c124ba9bcf7610d6c8fdebe886b6fb0a5495f6723905a"
+  version "1.12.0"
+  sha256 "08fa79149e57192797e9e53c701cd8a211674df77909999bba9c8c12363459f4"
 
   url "https://github.com/qhr992/OmniHub/releases/download/v#{version}/OmniHub-#{version}.dmg"
   name "OmniHub"
